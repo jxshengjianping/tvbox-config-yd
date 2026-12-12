@@ -64,11 +64,12 @@
   ],
   "lives": [
     {
-      "name": "建平直播",
+      "name": "建平",
+      "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/sjpzbywl.txt",
-      "playerType": 1,
-      "ua": "okhttp/3.8.1",
-      "timeout": 10
+      "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
+      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/icons/{name}.png",
+      "timeout": 5
     }
   ],
   "logo": "http://w.junce.dpdns.org/fm.gif",
