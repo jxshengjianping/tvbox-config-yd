@@ -64,13 +64,8 @@
   ],
   "lives": [
     {
-      "epg": "https://material.1989.click/epg.xml.gz",
-      "name": "Gather「果」",
-      "playerType": 2,
-      "timeout": 10,
-      "type": 3,
-      "ua": "okhttp/3.8.1",
-      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
+      "name": "建平直播",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/sjpzbywl.txt"
     }
   ],
   "logo": "http://w.junce.dpdns.org/fm.gif",
